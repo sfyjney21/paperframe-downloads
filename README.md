@@ -2,7 +2,7 @@
 
 PaperFrame 是一款用拆机墨水屏制作的相框。微信小程序可裁图、预览和传照片，相框也可以显示日历。
 
-[下载 v0.1.0 样机预览版](https://github.com/sfyjney21/paperframe-downloads/releases/tag/v0.1.0-preview.1)
+[下载 v0.1.0 样机预览版](https://github.com/sfyjney21/paperframe-downloads/releases/tag/v0.1.0-preview.1) · [查看完整源码](https://github.com/sfyjney21/paperframe)
 
 ## 硬件
 
